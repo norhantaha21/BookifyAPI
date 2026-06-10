@@ -1,0 +1,6 @@
+@BookifyAPI_HostAddress = http://localhost:5195
+
+GET {{BookifyAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
